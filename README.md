@@ -13,6 +13,7 @@ Année : 2026-2027
 | [TD06](td06_enonce.ipynb) | Logique, flux de contrôle et boucles | :white_check_mark: |
 | [TD07](td07_enonce.ipynb) | Étude de cas + Mini-projet 1 | :white_check_mark: |
 | [TD08](td08_enonce.ipynb) | Pandas : agrégation et transformation | :white_check_mark: |
+| [TD10](td10_enonce.ipynb) | Découpage indexation et virtualisation des DataFrames | :white_check_mark: |
 
- ### Crédits
+ ## Crédits
  Cours de M. Guéry- Faculté d'Economie, UPJV
