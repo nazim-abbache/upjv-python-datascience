@@ -14,6 +14,7 @@ Année : 2026-2027
 | [TD07](td07_enonce.ipynb) | Étude de cas + Mini-projet 1 | :white_check_mark: |
 | [TD08](td08_enonce.ipynb) | Pandas : agrégation et transformation | :white_check_mark: |
 | [TD10](td10_enonce.ipynb) | Découpage indexation et virtualisation des DataFrames | :white_check_mark: |
+| [TD11](td11_enonce.ipynb) | Mini-projet 2 — Analyse des scores SAT NYC | :white_check_mark: |
 
  ## Crédits
  Cours de M. Guéry- Faculté d'Economie, UPJV
